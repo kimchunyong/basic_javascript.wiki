@@ -102,4 +102,23 @@ console.log(foo['name']);
 > foo
 ```
 
+## 객체의 깊은복사
+깊은 복사를 하기 위해서는 새로운 객체를 만들고 ,for in반복문을 통해 원본 객체에 반복을 돌려 키와 값을 하나하나 옮긴다.
+```JS
+ function clone(obj) {
+    var output = {};
+    for(var i in obj){
+        output[i] = obj[i];
+    }
+    return output;
+ }
+ var original = {a: 10, b: 20};
+ var referenced = original;
+ var cloned = clone(original);
+ cloned.c = 30;
+
+ console.log(original); //{a: 10, b:20}
+ console.log(cloned); //{a:10, b:20, c:30}
+```
+
 출처:[http://insanehong.kr/post/javascript-object/](http://insanehong.kr/post/javascript-object/)
