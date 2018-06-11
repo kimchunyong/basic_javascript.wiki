@@ -94,6 +94,12 @@ Object 객체는 Built-in 객체로서 최상위레벨의 객체((Top-Level-Obje
 var foo = {name:'foo'};
 console.log(foo);
 ```
+
 즉 객체는 자기 자신을 이루는 요소들을 저장한 배열들의 집한체이며 이들은 chain 이라는 연결 구조를 가지고 있다.
+```JS
+var foo = {name:'foo'};
+console.log(foo['name']);
+> foo
+```
 
 출처:[http://insanehong.kr/post/javascript-object/](http://insanehong.kr/post/javascript-object/)
