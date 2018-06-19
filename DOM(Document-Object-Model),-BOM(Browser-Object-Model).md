@@ -1,5 +1,6 @@
 ![](https://t1.daumcdn.net/cfile/tistory/999BDD3359CDB07411)
 
+
 ## DOM(Document Object Model)
 
 문서 객체 모델은 HTML,XML 문서의 프로그래밍 interface이다 DOM은 문서의 구조화된표현(structured representation)을 제공하며 프로그래밍 언어가 DOM 구조에 접근 할 수 있는 방법을 제공하여 그들의 문서 구조 및 스타일, 내용 등을 변경할 수 있게 돕니다.
@@ -14,3 +15,22 @@ DOM은 구조화된 node와 property와 method를 갖고 있는 Object로 문서
 
 ~ 보여지는 페이지 문서를 조작하는 객체를 문서 객체모델(Document Object Model) DOM이라고 한다.
 EX) body안에 있는 내용들(웹페이지의 내용을 제어한다.)
+
+## BOM(Browser Object Model)
+
+브라우저 객체 모델(Browser Object Model)은 자바스크립트가 브라우저와 소통하기 위한 모델이다.
+공식 표준은 아니지만 모든 브라우저 대부분이 자바스크립트 상호작용에 있어 비슷한 메소드와 속성으로 동작하기에 이와 같은 메소드들을 통칭하여 BOM이라고 한다. BOM(Browser Object Model)은 웹 브라우저 창을 관리할 목적으로 제공되는 객체 모음을 대상으로 하는 모델로써, 자바 스크립트 등에서 이를 사용할 수 있다.브라우저 제작사 마다 세부사항이 다소 다르게 구현되고 한정적이다.
+
+### 특징
+
+웹브라우저의 윈도우 객체를 대상으로 하는 윈도우 객체 모델의 일정으로 비표준적이나 대부분의 웹브라우저는 Netscape3를 표준처럼 많이 따른다. 이를 DOM Level 0 이라고도 부르며 웹브라우저를 위한 객체 모델의 표준으로는 DOM(Document Object Model)이 있다.
+BOM의 역활은 웹브라우저의 버튼,URL 주소 입력창, 타이틀 바 등 웹브라우저 윈도우 및 웹페이지의 이부분을 제어할 수 있게끔 하는 윈도우 객체 모델이다.
+
+### Window 객체
+
+- window 객체는 모든 브라우저로부터 지원받으며 이는 브라우저의 window를 지칭한다.
+- 모든 전역 자바스크립트 객체, 함수, 변수들은 자동적으로 window 객체의 멤버가 된다.
+- 전역 변수는 window객체의 속성이 되고 전역 함수는 window 객체의 함수가 된다.
+- HTML DOM의 Document객체 역시 window 객체의 속성이다. 
+
+>[출처:블로그-jayzzz](http://jayzzz.tistory.com/64)
